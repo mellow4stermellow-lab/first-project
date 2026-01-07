@@ -1,0 +1,9 @@
+.header {
+  border: 5px solid red;
+  border-radius: 15px;
+  background-color: darkmagenta;
+  text-align: center;
+  display: inline-block;
+  position: absolute;
+  inset: 0;
+}
